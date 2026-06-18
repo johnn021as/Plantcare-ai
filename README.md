@@ -250,11 +250,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Aditya Singh**
 
-- GitHub: https://github.com/learner0018
+- GitHub: https://github.com/johnn021as
 - LinkedIn: https://www.linkedin.com/in/aditya-singh-083b02351/
 - Email: adityasinghdrdo70@gmail.com
 
-**Project Link:** https://github.com/learner0018/Plantcare-ai
+**Project Link:** https://github.com/johnn021as/Plantcare-ai
 
 ---
 
