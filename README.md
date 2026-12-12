@@ -62,7 +62,7 @@ An intelligent web application that uses Convolutional Neural Networks (CNN) to 
 - Lucide Icons
 
 **AI Integration:**
-- Anthropic Claude API
+- Hugging face API
 - Natural Language Processing
 - Context-aware responses
 
@@ -137,7 +137,7 @@ plantcare-ai/
 ├── app.py                      # Main Flask application
 ├── model_handler.py            # AI model inference
 ├── disease_database.py         # Disease information database
-├── ai_chat_handler.py          # Claude AI integration
+├── ai_chat_handler.py          # Huggingface AI integration
 ├── train_model.py              # Model training script
 ├── requirements.txt            # Python dependencies
 ├── .env                        # Environment variables (not in repo)
@@ -242,7 +242,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Dataset:** [PlantVillage Dataset](https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset) from Kaggle
 - **Base Model:** MobileNetV2 from TensorFlow
-- **AI Chat:** Anthropic Claude API
+- **AI Chat:** Huggingface API
 - **Icons:** Lucide Icons
 - **Styling:** Tailwind CSS
 
